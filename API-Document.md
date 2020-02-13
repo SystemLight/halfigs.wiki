@@ -92,25 +92,25 @@
 
 # remove
 
-function removeEmptyFolder(dirPath: string): Promise<IOptionMessage>;
+## function removeEmptyFolder(dirPath: string): Promise<IOptionMessage>;
 
 删除空文件夹.
 
 * `dirPath`: 文件夹路径.
 
-function removeFile(filePath: string): Promise<IOptionMessage>;
+## function removeFile(filePath: string): Promise<IOptionMessage>;
 
 删除文件.
 
 * `filePath`: 文件路径.
 
-function removeFolder(dirPath: string): Promise<IOptionMessage>;
+## function removeFolder(dirPath: string): Promise<IOptionMessage>;
 
 删除文件夹，不管是否存在文件.
 
 * `dirPath`: 文件夹路径.
 
-function rm(path: string): Promise<IOptionMessage>;
+## function rm(path: string): Promise<IOptionMessage>;
 
 删除文件或文件夹，不管文件夹是否存在文件，rm -rf.
 
