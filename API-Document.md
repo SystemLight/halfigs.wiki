@@ -28,14 +28,6 @@
 
 * `data` *(可选)* : 写入文件的内容.
 
-## createFile(filePath: string, data?: any): Promise<IOptionMessage>;
-
-创建一个文件.
-
-* `filePath`: 指定文件路径.
-
-* `data` *(可选)* : 写入文件的内容.
-
 ## createNestedFile(filePath: string, data: any): Promise<IOptionMessage>;
 
 创建一个文件，如果目录不存在可以会自动递归创建.
